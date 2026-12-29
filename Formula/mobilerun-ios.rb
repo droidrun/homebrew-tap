@@ -1,7 +1,7 @@
 class MobilerunIos < Formula
   desc "Bridge a local iPhone to the Mobilerun cloud over a single websocket"
   homepage "https://github.com/droidrun/mobilerun-ios-releases"
-  version "0.7.1"
+  version "0.8.0"
 
   # Portal recording and the browser-compat H.264 transcoder spawn ffmpeg; the
   # release is validated against FFmpeg 8. ffmpeg@8 is keg-only, and the binary
@@ -10,23 +10,23 @@ class MobilerunIos < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.7.1/mobilerun-ios-v0.7.1-darwin-arm64"
-      sha256 "60e3008bd4b14eee119558d0f4ece77c5b4e05eb0f465713b6db0a35cc66b0a8"
+      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.8.0/mobilerun-ios-v0.8.0-darwin-arm64"
+      sha256 "70ac73b1782cea2c65ec5e17ca21aa2db9e25541b117529a0f6075904855bdf9"
     end
     on_intel do
-      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.7.1/mobilerun-ios-v0.7.1-darwin-amd64"
-      sha256 "35f1ddaefd5a426337f373148e5e4761f902d41c7bbfca0da98b3a5e5a43ee36"
+      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.8.0/mobilerun-ios-v0.8.0-darwin-amd64"
+      sha256 "973e15f003b0e4623535be6b348aae92a1e5d6d538d4217668588265e074e914"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.7.1/mobilerun-ios-v0.7.1-linux-arm64"
-      sha256 "89b6cf00973a1e8a6d447d6e44bd9409bdd7ba0f405e284a4d0827fa245afdeb"
+      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.8.0/mobilerun-ios-v0.8.0-linux-arm64"
+      sha256 "4bf8c631ea714117a43c9b19f2f95fe29633119b08e8cb61fae2c1323ab62f66"
     end
     on_intel do
-      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.7.1/mobilerun-ios-v0.7.1-linux-amd64"
-      sha256 "00393dcae95643a1c8edf8f2b282a2df327f88ac89278b81a6c5992f16dc94c3"
+      url "https://github.com/droidrun/mobilerun-ios-releases/releases/download/v0.8.0/mobilerun-ios-v0.8.0-linux-amd64"
+      sha256 "358d470d5a2f649ff683fd0ee923511867c4ab03767ad3a31bec71186900abda"
     end
   end
 
